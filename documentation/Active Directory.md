@@ -99,3 +99,9 @@ Domain integration was validated through:
 - Access to domain-managed SMB resources.
 
 The workstation is located within the `Corp\Workstations` OU, allowing workstation-specific policies to be applied centrally.
+
+## 7. Supporting Evidence
+
+[Screenshots](https://github.com/gaudenzirobert/Windows-Server-Active-Directory-Homelab/tree/main/documentation/screenshots) and technical evidence can be found in their own sub-folder.
+
+The documentation focuses on architecture, system roles, and configuration outcomes rather than exposing the private network environment.
