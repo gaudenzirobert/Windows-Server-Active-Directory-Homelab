@@ -136,6 +136,6 @@ The following checks were performed and validated during deployment and configur
 
 ## 7. Supporting Evidence
 
-Screenshots and technical evidence can be found in their own sub-folder.
+[Screenshots](https://github.com/gaudenzirobert/Windows-Server-Active-Directory-Homelab/tree/main/documentation/screenshots) and technical evidence can be found in their own sub-folder.
 
 The documentation focuses on architecture, system roles, and configuration outcomes rather than exposing the private network environment.
